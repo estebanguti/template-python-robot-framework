@@ -1,0 +1,32 @@
+# Robot Framework specific ignores
+results/
+output.xml
+log.html
+report.html
+*.png  # Often used for screenshots on failure, adjust if you commit screenshots for documentation
+*.jpg
+*.jpeg
+*.gif
+
+# Python specific ignores
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+env/
+.env/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-arg.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
